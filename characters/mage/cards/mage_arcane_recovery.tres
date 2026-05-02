@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://i1feo2vi4n3b"]
+
+[ext_resource type="Texture2D" uid="uid://dt1svunofdv0x" path="res://assets/card/mage_arcane_recovery.png" id="1_e7efn"]
+[ext_resource type="Texture2D" uid="uid://bqflj88pgv12b" path="res://assets/cardimage/44abd012-656d-41b3-b19b-ad42b983aced.png" id="1_ehpcu"]
+[ext_resource type="Script" uid="uid://bgajet67cwfg6" path="res://characters/mage/cards/mage_arcane_recovery.gd" id="2_e7efn"]
+
+[resource]
+script = ExtResource("2_e7efn")
+id = "mage_arcane_recovery"
+image = ExtResource("1_e7efn")
+card_image = ExtResource("1_ehpcu")
+cardName = "Arcane Recovery"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

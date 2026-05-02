@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://hnb41282fycq"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_054jq"]
+
+[node name="EnemyActionPicker" type="Node"]
+script = ExtResource("1_054jq")

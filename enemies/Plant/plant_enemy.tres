@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=4 format=3 uid="uid://d2dc6whqgmi2r"]
+
+[ext_resource type="PackedScene" uid="uid://othig645qli6" path="res://enemies/Plant/plant_enemy_ai.tscn" id="1_idtkx"]
+[ext_resource type="Texture2D" uid="uid://brolwasihqf35" path="res://assets/Enemy/plant.png" id="2_22rg7"]
+[ext_resource type="Script" uid="uid://coxuoe60obkqy" path="res://custom_resources/enemy_stats.gd" id="3_5piim"]
+
+[resource]
+script = ExtResource("3_5piim")
+ai = ExtResource("1_idtkx")
+visual_scale = 0.2
+max_health = 20
+art = ExtResource("2_22rg7")
+metadata/_custom_type_script = "uid://coxuoe60obkqy"

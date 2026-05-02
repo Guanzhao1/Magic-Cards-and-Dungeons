@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=4 format=3 uid="uid://cya2muksecbuq"]
+
+[ext_resource type="Script" uid="uid://coxuoe60obkqy" path="res://custom_resources/enemy_stats.gd" id="1_4asxl"]
+[ext_resource type="PackedScene" uid="uid://e2atqsf0qeva" path="res://enemies/Stone/stone_enemy_ai.tscn" id="1_hrsbv"]
+[ext_resource type="Texture2D" uid="uid://beqf856iya6jf" path="res://assets/Enemy/stone.png" id="2_6rqvc"]
+
+[resource]
+script = ExtResource("1_4asxl")
+ai = ExtResource("1_hrsbv")
+visual_scale = 0.6
+max_health = 35
+art = ExtResource("2_6rqvc")
+metadata/_custom_type_script = "uid://coxuoe60obkqy"

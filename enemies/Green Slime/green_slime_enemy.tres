@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=4 format=3 uid="uid://bny0beplcc3h0"]
+
+[ext_resource type="Script" uid="uid://coxuoe60obkqy" path="res://custom_resources/enemy_stats.gd" id="1_8mrog"]
+[ext_resource type="Texture2D" uid="uid://pwopr1gwpvs7" path="res://assets/Enemy/normal_2D-0.png" id="1_e1eia"]
+[ext_resource type="PackedScene" uid="uid://ckt7p8c2hh28x" path="res://enemies/Green Slime/green_slime_enemy_ai.tscn" id="1_i674o"]
+
+[resource]
+script = ExtResource("1_8mrog")
+ai = ExtResource("1_i674o")
+visual_scale = 0.3
+max_health = 20
+art = ExtResource("1_e1eia")
+metadata/_custom_type_script = "uid://coxuoe60obkqy"

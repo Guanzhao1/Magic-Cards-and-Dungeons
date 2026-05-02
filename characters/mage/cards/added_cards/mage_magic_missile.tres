@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://b2rx11xouk7bn"]
+
+[ext_resource type="Texture2D" uid="uid://dwne4djovbxkj" path="res://assets/cardimage/ChatGPT Image 2026年3月4日 14_01_02.png" id="1_ifoy3"]
+[ext_resource type="Texture2D" uid="uid://dcixn2axd5i8l" path="res://assets/card/mage_magic_missile.png" id="1_nq6kb"]
+[ext_resource type="Script" uid="uid://drpa4li6nx8y2" path="res://characters/mage/cards/added_cards/mage_magic_missile.gd" id="2_ifoy3"]
+
+[resource]
+script = ExtResource("2_ifoy3")
+id = "mage_magic_missile"
+target = 1
+cost = 1
+image = ExtResource("1_nq6kb")
+card_image = ExtResource("1_ifoy3")
+cardName = "Magic Missile"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

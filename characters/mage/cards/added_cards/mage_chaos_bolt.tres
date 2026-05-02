@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://clrldwhfnixax"]
+
+[ext_resource type="Texture2D" uid="uid://cg5p88gv7wjgp" path="res://assets/cardimage/ChatGPT Image 2026年3月4日 14_01_08.png" id="1_bmi4j"]
+[ext_resource type="Texture2D" uid="uid://cxrs73g2mwjyp" path="res://assets/card/mage_chaos_bolt.png" id="1_ihab0"]
+[ext_resource type="Script" uid="uid://bsofg3fht60b0" path="res://characters/mage/cards/added_cards/mage_chaos_bolt.gd" id="2_ihab0"]
+
+[resource]
+script = ExtResource("2_ihab0")
+id = "mage_chaos_bolt"
+target = 1
+cost = 1
+image = ExtResource("1_ihab0")
+card_image = ExtResource("1_bmi4j")
+cardName = "Chaos Bolt"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

@@ -1,0 +1,81 @@
+[gd_scene load_steps=4 format=3 uid="uid://b3lr1enqs2yje"]
+
+[ext_resource type="Script" uid="uid://cdiyb7nseef50" path="res://scenes/Event/Sacrifice.gd" id="1_37bks"]
+[ext_resource type="Texture2D" uid="uid://b1l6vtba3usq3" path="res://scenes/Event/Statue.png" id="2_37bks"]
+[ext_resource type="PackedScene" uid="uid://bsb4yym6axpok" path="res://scenes/cardUI/card_ui.tscn" id="3_rk1vm"]
+
+[node name="Sacrifice" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_37bks")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(581.0065, 316.5)
+scale = Vector2(0.7602088, 0.66503906)
+texture = ExtResource("2_37bks")
+
+[node name="Divine Statue" type="Label" parent="."]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 1157.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 70
+text = "Divine Statue"
+horizontal_alignment = 1
+
+[node name="text" type="Label" parent="."]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 364.0
+offset_right = 1150.0
+offset_bottom = 469.0
+theme_override_colors/font_color = Color(1, 1, 0.84313726, 1)
+theme_override_font_sizes/font_size = 45
+text = "How much money to invest"
+horizontal_alignment = 1
+
+[node name="0" type="Button" parent="."]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 514.0
+offset_right = 272.0
+offset_bottom = 631.0
+theme_override_font_sizes/font_size = 64
+text = "0"
+
+[node name="2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 513.0
+offset_top = 517.0
+offset_right = 627.0
+offset_bottom = 634.0
+theme_override_font_sizes/font_size = 64
+text = "2"
+
+[node name="4" type="Button" parent="."]
+layout_mode = 0
+offset_left = 874.0
+offset_top = 517.0
+offset_right = 988.0
+offset_bottom = 634.0
+theme_override_font_sizes/font_size = 64
+text = "4
+"
+
+[node name="RewardCardUI" parent="." instance=ExtResource("3_rk1vm")]
+layout_mode = 1
+offset_left = 515.0
+offset_top = 138.0
+offset_right = 665.0
+offset_bottom = 348.0
+
+[node name="ExitButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 489.0
+offset_top = 538.0
+offset_right = 646.0
+offset_bottom = 612.0
+theme_override_font_sizes/font_size = 50
+text = "exit"

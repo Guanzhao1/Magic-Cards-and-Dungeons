@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://dwhvis3wxkefk"]
+
+[ext_resource type="Texture2D" uid="uid://b6ydjg37c8ouk" path="res://assets/cardimage/ChatGPT Image 2026年3月25日 13_44_11.png" id="1_vrjqn"]
+[ext_resource type="Texture2D" uid="uid://br2u4lhi8c8hm" path="res://assets/card/mage_gust.png" id="1_yxtd5"]
+[ext_resource type="Script" uid="uid://coxcdabpc33ue" path="res://characters/mage/cards/added_cards/mage_gust.gd" id="2_yxtd5"]
+
+[resource]
+script = ExtResource("2_yxtd5")
+id = "mage_gust"
+target = 2
+cost = 1
+image = ExtResource("1_yxtd5")
+card_image = ExtResource("1_vrjqn")
+cardName = "Gust"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

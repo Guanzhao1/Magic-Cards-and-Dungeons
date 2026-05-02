@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://b3jq8qwdbfcjs"]
+
+[ext_resource type="PackedScene" uid="uid://bsb4yym6axpok" path="res://scenes/cardUI/card_ui.tscn" id="1_ha178"]
+[ext_resource type="Script" uid="uid://b532tump836ki" path="res://scenes/UI/hand.gd" id="2_jl7sv"]
+[ext_resource type="Texture2D" uid="uid://dys7n6jtsuh2f" path="res://assets/background/dungeon1.png" id="2_mpo2y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mpo2y"]
+size = Vector2(1152, 379)
+
+[node name="Battle" type="Node2D"]
+metadata/_edit_lock_ = true
+
+[node name="Dungeon1" type="Sprite2D" parent="."]
+position = Vector2(573.75, 323.5)
+scale = Vector2(0.7626953, 0.7626953)
+texture = ExtResource("2_mpo2y")
+
+[node name="CradDropArea" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CradDropArea"]
+position = Vector2(576, 186.5)
+shape = SubResource("RectangleShape2D_mpo2y")
+
+[node name="battleUI" type="CanvasLayer" parent="." groups=["ui_Layer"]]
+
+[node name="hand" type="HBoxContainer" parent="battleUI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -530.0
+offset_top = -210.0
+offset_right = 530.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+script = ExtResource("2_jl7sv")
+
+[node name="CardUI" parent="battleUI/hand" instance=ExtResource("1_ha178")]
+layout_mode = 2
+
+[node name="CardUI2" parent="battleUI/hand" instance=ExtResource("1_ha178")]
+layout_mode = 2
+
+[node name="CardUI3" parent="battleUI/hand" instance=ExtResource("1_ha178")]
+layout_mode = 2

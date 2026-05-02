@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=4 format=3 uid="uid://sb8nwmvi3b0u"]
+
+[ext_resource type="Script" uid="uid://coxuoe60obkqy" path="res://custom_resources/enemy_stats.gd" id="1_4p15y"]
+[ext_resource type="PackedScene" uid="uid://b4b2icvvmacuk" path="res://enemies/Devil/devil_enemy_ai.tscn" id="1_xosyp"]
+[ext_resource type="Texture2D" uid="uid://dwa28mhvp0p7o" path="res://assets/Enemy/devil.png" id="2_emvos"]
+
+[resource]
+script = ExtResource("1_4p15y")
+ai = ExtResource("1_xosyp")
+visual_scale = 0.25
+max_health = 40
+art = ExtResource("2_emvos")
+metadata/_custom_type_script = "uid://coxuoe60obkqy"

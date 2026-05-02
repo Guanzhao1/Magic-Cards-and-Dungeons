@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://3ho05uyduft0"]
+
+[ext_resource type="Texture2D" uid="uid://c7ubyplrgqc4j" path="res://assets/card/mage_shield.png.png" id="1_58krg"]
+[ext_resource type="Texture2D" uid="uid://depnn1on3v0vi" path="res://assets/cardimage/d081735c-012f-4872-94ab-1d9fa79f4ced.png" id="1_i4eio"]
+[ext_resource type="Script" uid="uid://b4psy3yvfeb21" path="res://characters/mage/cards/mage_shield.gd" id="2_58krg"]
+
+[resource]
+script = ExtResource("2_58krg")
+id = "mage_shield"
+cost = 1
+image = ExtResource("1_58krg")
+card_image = ExtResource("1_i4eio")
+cardName = "Shield"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

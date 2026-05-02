@@ -1,0 +1,90 @@
+[gd_scene load_steps=14 format=3 uid="uid://b3jq8qwdbfcjs"]
+
+[ext_resource type="Script" uid="uid://c78dfucmwg3yp" path="res://scenes/Battle/battle.gd" id="1_8cp08"]
+[ext_resource type="PackedScene" uid="uid://dwi6kuipo7quj" path="res://scenes/Enemy/enemy.tscn" id="2_i3j6n"]
+[ext_resource type="Script" uid="uid://b532tump836ki" path="res://scenes/UI/hand.gd" id="2_jl7sv"]
+[ext_resource type="Texture2D" uid="uid://dys7n6jtsuh2f" path="res://assets/background/dungeon1.png" id="2_mpo2y"]
+[ext_resource type="PackedScene" uid="uid://y5o3vb1xtmgj" path="res://scenes/Player/player.tscn" id="3_xhdm5"]
+[ext_resource type="Script" uid="uid://bwwag1yh8mqk4" path="res://scenes/UI/battle_ui.gd" id="4_f7rmk"]
+[ext_resource type="Resource" uid="uid://325wgoaiwpgj" path="res://characters/mage/mage.tres" id="4_i3j6n"]
+[ext_resource type="Script" uid="uid://bd446cynvbnk2" path="res://scenes/Enemy/enemy_handler.gd" id="4_ikqpk"]
+[ext_resource type="Resource" uid="uid://w28g3xdes7nj" path="res://enemies/Dragon/dragon_enemy.tres" id="6_f7rmk"]
+[ext_resource type="Texture2D" uid="uid://n6uekfvjl4cv" path="res://assets/UI/enemy_ui/each mana.png" id="7_f7rmk"]
+[ext_resource type="Script" uid="uid://c7aclcu4a52ab" path="res://scenes/Player/player_handler.gd" id="7_o023q"]
+[ext_resource type="PackedScene" uid="uid://bl8e48dcnr2ue" path="res://scenes/UI/mana_ui.tscn" id="9_ikqpk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mpo2y"]
+size = Vector2(1152, 379)
+
+[node name="Battle" type="Node2D"]
+script = ExtResource("1_8cp08")
+char_stats = ExtResource("4_i3j6n")
+metadata/_edit_lock_ = true
+
+[node name="Dungeon1" type="Sprite2D" parent="."]
+position = Vector2(573.75, 323.5)
+scale = Vector2(0.7626953, 0.7626953)
+texture = ExtResource("2_mpo2y")
+
+[node name="CradDropArea" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CradDropArea"]
+position = Vector2(576, 186.5)
+shape = SubResource("RectangleShape2D_mpo2y")
+
+[node name="EnemyHandler" type="Node2D" parent="."]
+script = ExtResource("4_ikqpk")
+
+[node name="enemy" parent="EnemyHandler" instance=ExtResource("2_i3j6n")]
+position = Vector2(609, 240)
+stats = ExtResource("6_f7rmk")
+enemy_mana_icon = ExtResource("7_f7rmk")
+
+[node name="Player" parent="." instance=ExtResource("3_xhdm5")]
+position = Vector2(577, 318)
+stats = ExtResource("4_i3j6n")
+
+[node name="PlayerHandler" type="Node" parent="." node_paths=PackedStringArray("hand")]
+script = ExtResource("7_o023q")
+hand = NodePath("../battleUI/hand")
+
+[node name="battleUI" type="CanvasLayer" parent="." groups=["ui_layer"]]
+script = ExtResource("4_f7rmk")
+
+[node name="hand" type="HBoxContainer" parent="battleUI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -530.0
+offset_top = -210.0
+offset_right = 530.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+script = ExtResource("2_jl7sv")
+
+[node name="ManaUI" parent="battleUI" instance=ExtResource("9_ikqpk")]
+offset_left = 25.0
+offset_top = 16.0
+offset_right = 65.0
+offset_bottom = 56.0
+char_stats = ExtResource("4_i3j6n")
+
+[node name="EndTurnButton" type="Button" parent="battleUI"]
+unique_name_in_owner = true
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -175.0
+offset_top = -269.0
+offset_right = -97.0
+offset_bottom = -238.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(2, 2)
+text = "End Turn"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://b2mp6icmutixh"]
+
+[ext_resource type="Texture2D" uid="uid://br5vhr2ps4ti1" path="res://assets/cardimage/3290a374-fbd9-4ec1-a097-837fb306417a.png" id="1_4hsb8"]
+[ext_resource type="Texture2D" uid="uid://cyiwo2fqbt56a" path="res://assets/card/mage_mana_armor.png" id="2_nja8k"]
+[ext_resource type="Script" uid="uid://bhlg1i2jsa2vt" path="res://characters/mage/cards/added_cards/mage_mana_armor.gd" id="3_4hsb8"]
+
+[resource]
+script = ExtResource("3_4hsb8")
+id = "mage_mana_armor"
+type = 1
+cost = 2
+image = ExtResource("2_nja8k")
+card_image = ExtResource("1_4hsb8")
+cardName = "Mana Armor"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

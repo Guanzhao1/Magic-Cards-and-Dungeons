@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://c3tknfk7a4q5y"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_27r6v"]
+[ext_resource type="Script" uid="uid://dkq35vx7ghoy8" path="res://enemies/Dragon/dragon_action_1.gd" id="2_xys8f"]
+[ext_resource type="Script" uid="uid://cgdn5ru2dksow" path="res://enemies/Dragon/dragon_action_2.gd" id="3_64klx"]
+[ext_resource type="Script" uid="uid://yaht1rbyuueo" path="res://enemies/Dragon/dragon_action_3.gd" id="4_xf35u"]
+
+[node name="DragonEnemyAi" type="Node"]
+script = ExtResource("1_27r6v")
+metadata/_custom_type_script = "uid://ci1gcllflqtdr"
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_xys8f")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_64klx")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_xf35u")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"

@@ -1,0 +1,40 @@
+[gd_scene load_steps=3 format=3 uid="uid://bmcj6g2n8mabc"]
+
+[ext_resource type="Script" uid="uid://b8nftcl1bbi2y" path="res://scenes/StartScreen/start_screen.gd" id="1_ufvwy"]
+[ext_resource type="Texture2D" uid="uid://c82pbk4f8xue" path="res://scenes/StartScreen/start.png" id="2_obm3e"]
+
+[node name="StartScreen" type="Node2D"]
+script = ExtResource("1_ufvwy")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(574, 360.99997)
+scale = Vector2(0.7481587, 0.7931522)
+texture = ExtResource("2_obm3e")
+
+[node name="GameName" type="Label" parent="."]
+offset_left = -1.0
+offset_top = 29.0
+offset_right = 1143.0
+offset_bottom = 365.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 75
+text = "Magic Cards 
+and
+Dungeons"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="."]
+offset_left = 527.0
+offset_top = 418.0
+offset_right = 634.0
+offset_bottom = 484.0
+theme_override_font_sizes/font_size = 42
+text = "Start"
+
+[node name="ExitButton" type="Button" parent="."]
+offset_left = 526.0
+offset_top = 505.0
+offset_right = 633.0
+offset_bottom = 571.0
+theme_override_font_sizes/font_size = 42
+text = "Exit"

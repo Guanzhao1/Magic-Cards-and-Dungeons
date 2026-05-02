@@ -1,0 +1,33 @@
+[gd_scene load_steps=9 format=3 uid="uid://dwi6kuipo7quj"]
+
+[ext_resource type="Script" uid="uid://cmdabese56age" path="res://scenes/Enemy/enemy.gd" id="1_vamnb"]
+[ext_resource type="PackedScene" uid="uid://f8l368l2amy4" path="res://scenes/UI/stats_ui.tscn" id="2_84vye"]
+[ext_resource type="Texture2D" uid="uid://bmhic283tr2ec" path="res://assets/UI/enemy_ui/attack.png" id="2_ebm38"]
+[ext_resource type="Texture2D" uid="uid://pwopr1gwpvs7" path="res://assets/Enemy/normal_2D-0.png" id="2_vamnb"]
+[ext_resource type="Texture2D" uid="uid://bhldi7r36gn32" path="res://assets/UI/enemy_ui/mana.png" id="4_fx0l5"]
+[ext_resource type="Script" uid="uid://dvsulo366nuk3" path="res://scenes/Enemy/enemy_intent_ui.gd" id="4_o5uld"]
+[ext_resource type="Texture2D" uid="uid://cqy3gw4ty2ry0" path="res://assets/UI/enemy_ui/block.png" id="5_pg6jp"]
+[ext_resource type="Texture2D" uid="uid://b1dn6n7u5hq45" path="res://assets/UI/enemy_ui/heal.png" id="6_lkp36"]
+
+[node name="enemy" type="Node2D"]
+script = ExtResource("1_vamnb")
+damage_icon = ExtResource("2_ebm38")
+enemy_mana_icon = ExtResource("4_fx0l5")
+block_icon = ExtResource("5_pg6jp")
+heal_icon = ExtResource("6_lkp36")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-27, 8)
+scale = Vector2(0.27, 0.27)
+texture = ExtResource("2_vamnb")
+
+[node name="StatsUI" parent="." instance=ExtResource("2_84vye")]
+offset_left = -135.0
+offset_top = -125.0
+offset_right = 11.0
+offset_bottom = -102.0
+scale = Vector2(1.5, 1.5)
+
+[node name="EnemyIntentUI" type="Node2D" parent="."]
+position = Vector2(122, -66)
+script = ExtResource("4_o5uld")

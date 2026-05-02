@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://vpkwvelhig0e"]
+
+[ext_resource type="Script" uid="uid://dubba2r1fievl" path="res://characters/mage/cards/added_cards/mage_mana_burst.gd" id="1_fahkv"]
+[ext_resource type="Texture2D" uid="uid://bhoq8bbi1x6h3" path="res://assets/card/mage_mana_burst.png" id="1_qnmuh"]
+[ext_resource type="Texture2D" uid="uid://daeevr7pvfens" path="res://assets/cardimage/ChatGPT Image 2026年3月4日 20_58_02.png" id="1_ueict"]
+
+[resource]
+script = ExtResource("1_fahkv")
+id = "mage_mana_burst"
+target = 1
+image = ExtResource("1_qnmuh")
+card_image = ExtResource("1_ueict")
+cardName = "Mana Burst"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

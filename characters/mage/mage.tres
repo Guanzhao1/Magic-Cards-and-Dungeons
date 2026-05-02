@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=3 format=3 uid="uid://c505h1xb43sci"]
+
+[ext_resource type="Script" uid="uid://ckhxja4nhdqhx" path="res://custom_resources/character_stats.gd" id="1_aesdv"]
+[ext_resource type="Resource" uid="uid://eipewod06ibu" path="res://characters/mage/mage_starting_deck.tres" id="2_cpyli"]
+
+[resource]
+script = ExtResource("1_aesdv")
+starting_deck = ExtResource("2_cpyli")
+cards_per_turn = 5
+max_mana = 6
+max_health = 30
+metadata/_custom_type_script = "uid://ckhxja4nhdqhx"

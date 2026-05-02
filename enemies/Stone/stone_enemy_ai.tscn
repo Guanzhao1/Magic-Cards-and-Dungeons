@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://e2atqsf0qeva"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_8djhi"]
+[ext_resource type="Script" uid="uid://dolridavc7jku" path="res://enemies/Stone/stone_action_1.gd" id="2_678nu"]
+[ext_resource type="Script" uid="uid://41l78a65bnjj" path="res://enemies/Stone/stone_action_2.gd" id="3_lcqph"]
+[ext_resource type="Script" uid="uid://wdxu0x6ueky0" path="res://enemies/Stone/stone_action_3.gd" id="4_bqnke"]
+
+[node name="StoneEnemyAi" type="Node"]
+script = ExtResource("1_8djhi")
+metadata/_custom_type_script = "uid://ci1gcllflqtdr"
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_678nu")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_lcqph")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_bqnke")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"

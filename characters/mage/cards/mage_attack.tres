@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://cwupig1gbp3ty"]
+
+[ext_resource type="Texture2D" uid="uid://17bj84gtnx70" path="res://assets/cardimage/87b64bab-8103-48c5-a9c3-66400db9d24f.png" id="1_6yk5b"]
+[ext_resource type="Texture2D" uid="uid://dtpj2gcc7vicl" path="res://assets/card/mage_attack.png" id="1_wiv2k"]
+[ext_resource type="Script" uid="uid://4qtnbpbnlyl6" path="res://characters/mage/cards/mage_attack.gd" id="2_wiv2k"]
+
+[resource]
+script = ExtResource("2_wiv2k")
+id = "mage_attack"
+target = 1
+cost = 1
+image = ExtResource("1_wiv2k")
+card_image = ExtResource("1_6yk5b")
+cardName = "Attack"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://4oujhu1d00s4"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_1snls"]
+[ext_resource type="Script" uid="uid://cqh752eah51ym" path="res://enemies/Goblin/goblin_action_1.gd" id="2_npqi6"]
+[ext_resource type="Script" uid="uid://blfsp5g2s3m42" path="res://enemies/Goblin/goblin_action_2.gd" id="3_qwryq"]
+[ext_resource type="Script" uid="uid://bsn658nchfojg" path="res://enemies/Goblin/goblin_action_3.gd" id="4_rrjqt"]
+
+[node name="GoblinEnemyAI" type="Node"]
+script = ExtResource("1_1snls")
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_npqi6")
+type = 1
+chance_weight = 1.0
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_qwryq")
+type = 1
+chance_weight = 1.0
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_rrjqt")
+type = 1
+chance_weight = 1.0

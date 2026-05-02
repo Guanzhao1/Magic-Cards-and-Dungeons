@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://b4b2icvvmacuk"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_tn4ew"]
+[ext_resource type="Script" uid="uid://cl4dcbrut1m5x" path="res://enemies/Devil/devil_action_1.gd" id="2_320jt"]
+[ext_resource type="Script" uid="uid://bqdp1enphf08" path="res://enemies/Devil/devil_action_2.gd" id="3_lahal"]
+[ext_resource type="Script" uid="uid://bm623aymxxy7f" path="res://enemies/Devil/devil_action_3.gd" id="4_s7qh2"]
+
+[node name="DevilEnemyAi" type="Node"]
+script = ExtResource("1_tn4ew")
+metadata/_custom_type_script = "uid://ci1gcllflqtdr"
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_320jt")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_lahal")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_s7qh2")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"

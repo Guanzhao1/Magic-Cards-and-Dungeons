@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://bl8e48dcnr2ue"]
+
+[ext_resource type="Script" uid="uid://dqo6agi8ulrqg" path="res://mana_ui.gd" id="1_xrx7v"]
+[ext_resource type="Texture2D" uid="uid://wyykne5rg2ik" path="res://assets/mana/mana6.png" id="2_d0ryx"]
+
+[node name="ManaUI" type="Panel"]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_xrx7v")
+
+[node name="ManaTexture" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 177.0
+offset_bottom = 424.80002
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_d0ryx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Enemy_mana" type="Label" parent="."]
+layout_mode = 0
+offset_top = 22.0
+offset_right = 130.66669
+offset_bottom = 45.0
+scale = Vector2(1.5, 1.5)
+theme_override_colors/font_color = Color(0.92156863, 0.043137256, 0.043137256, 1)
+text = "enemy's mana"
+horizontal_alignment = 1
+
+[node name="Your_mana" type="Label" parent="."]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 333.0
+offset_right = 125.0
+offset_bottom = 380.0
+scale = Vector2(1.5, 1.5)
+theme_override_colors/font_color = Color(0, 1, 0.89411765, 1)
+text = "your mana"
+horizontal_alignment = 1

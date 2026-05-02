@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://73pvohdsmr4x"]
+
+[ext_resource type="Texture2D" uid="uid://bghatkb8yjvjl" path="res://assets/cardimage/31e393c9-f660-4ed3-8f05-257acdbfa56a.png" id="1_rq6xr"]
+[ext_resource type="Texture2D" uid="uid://gujd6ohhov24" path="res://assets/card/mage_holy_light.png" id="2_1cbyc"]
+[ext_resource type="Script" uid="uid://boprs4jiml1os" path="res://characters/mage/cards/mage_holy_light_max.gd" id="3_rq6xr"]
+
+[resource]
+script = ExtResource("3_rq6xr")
+id = "mage_holy_light_max"
+cost = 1
+image = ExtResource("2_1cbyc")
+card_image = ExtResource("1_rq6xr")
+cardName = "holy light+"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

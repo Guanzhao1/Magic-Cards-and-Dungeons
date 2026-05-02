@@ -1,0 +1,83 @@
+[gd_scene load_steps=3 format=3 uid="uid://cjbp3jtjgohw1"]
+
+[ext_resource type="Script" uid="uid://cpmdpmovt4pri" path="res://scenes/Event/Diecfight.gd" id="1_4tww8"]
+[ext_resource type="Texture2D" uid="uid://uk2eww4u505f" path="res://scenes/Event/gamble.png" id="2_4tww8"]
+
+[node name="Diecfight" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_4tww8")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(575.4166, 304.60037)
+scale = Vector2(0.7527678, 0.70976496)
+texture = ExtResource("2_4tww8")
+
+[node name="Compare dice with gamblers" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 95.0
+offset_right = 1151.0
+offset_bottom = 195.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "Double or Nothing"
+horizontal_alignment = 1
+
+[node name="Dicefight" type="Label" parent="."]
+layout_mode = 0
+offset_left = 3.0
+offset_top = -18.0
+offset_right = 1151.0
+offset_bottom = 119.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 100
+text = "Gambling"
+horizontal_alignment = 1
+
+[node name="1" type="Button" parent="."]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 458.0
+offset_right = 266.0
+offset_bottom = 575.0
+theme_override_font_sizes/font_size = 64
+text = "1"
+
+[node name="3" type="Button" parent="."]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 461.0
+offset_right = 546.0
+offset_bottom = 578.0
+theme_override_font_sizes/font_size = 64
+text = "3"
+
+[node name="5" type="Button" parent="."]
+layout_mode = 0
+offset_left = 722.0
+offset_top = 461.0
+offset_right = 836.0
+offset_bottom = 578.0
+theme_override_font_sizes/font_size = 64
+text = "5"
+
+[node name="text" type="Label" parent="."]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 344.0
+offset_right = 1146.0
+offset_bottom = 454.0
+theme_override_colors/font_color = Color(1, 0, 1, 1)
+theme_override_font_sizes/font_size = 61
+text = "How much do you want to bet?"
+horizontal_alignment = 1
+
+[node name="ExitButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 947.0
+offset_top = 515.0
+offset_right = 1101.0
+offset_bottom = 586.0
+theme_override_font_sizes/font_size = 30
+text = "Exit"

@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://cbtqg1obcgo2o"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_nkqxr"]
+[ext_resource type="Script" uid="uid://bs6s01ix20c85" path="res://enemies/Slime/slime_action_1.gd" id="2_6e5of"]
+[ext_resource type="Script" uid="uid://drsuh1272w74r" path="res://enemies/Slime/slime_action_2.gd" id="3_lq8ug"]
+[ext_resource type="Script" uid="uid://b5cxk6q3r7u2d" path="res://enemies/Slime/slime_action_3.gd" id="4_minfb"]
+
+[node name="SlimeEnemyAi" type="Node"]
+script = ExtResource("1_nkqxr")
+metadata/_custom_type_script = "uid://ci1gcllflqtdr"
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_6e5of")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_lq8ug")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_minfb")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"

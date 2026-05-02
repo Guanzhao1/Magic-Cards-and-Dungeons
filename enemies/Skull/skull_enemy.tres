@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=4 format=3 uid="uid://din7r3efrj45f"]
+
+[ext_resource type="Script" uid="uid://coxuoe60obkqy" path="res://custom_resources/enemy_stats.gd" id="1_gfku5"]
+[ext_resource type="PackedScene" uid="uid://duxqic6eaqgxs" path="res://enemies/Skull/skull_enemy_ai.tscn" id="1_tcorn"]
+[ext_resource type="Texture2D" uid="uid://dqihly21jwhge" path="res://assets/Enemy/Skull.png" id="2_ve4cu"]
+
+[resource]
+script = ExtResource("1_gfku5")
+ai = ExtResource("1_tcorn")
+visual_scale = 0.25
+max_health = 30
+art = ExtResource("2_ve4cu")
+metadata/_custom_type_script = "uid://coxuoe60obkqy"

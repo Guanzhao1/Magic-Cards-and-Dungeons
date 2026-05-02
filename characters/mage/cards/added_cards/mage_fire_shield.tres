@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://b1a8qnapgqq40"]
+
+[ext_resource type="Texture2D" uid="uid://cj0l14hc8dceg" path="res://assets/cardimage/ChatGPT Image 2026年3月25日 13_44_24.png" id="1_77yqp"]
+[ext_resource type="Texture2D" uid="uid://4f2h8vr206p7" path="res://assets/card/mage_fire_shield.png" id="1_86pm2"]
+[ext_resource type="Script" uid="uid://d2wojnjxnxwc5" path="res://characters/mage/cards/added_cards/mage_fire_shield.gd" id="2_77yqp"]
+
+[resource]
+script = ExtResource("2_77yqp")
+id = "mage_fire_shield"
+target = 1
+cost = 1
+image = ExtResource("1_86pm2")
+card_image = ExtResource("1_77yqp")
+cardName = "Fire Shield"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

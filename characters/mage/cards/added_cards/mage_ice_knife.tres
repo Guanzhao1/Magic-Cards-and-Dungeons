@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://bidyk1ff0p2sx"]
+
+[ext_resource type="Texture2D" uid="uid://bj0rhjrujaqwh" path="res://assets/card/mage_ice_knife.png" id="1_ltqey"]
+[ext_resource type="Texture2D" uid="uid://2mw52xbkb3re" path="res://assets/cardimage/ChatGPT Image 2026年3月4日 14_01_12.png" id="1_o7k4q"]
+[ext_resource type="Script" uid="uid://d0ko411qoj7st" path="res://characters/mage/cards/added_cards/mage_ice_knife.gd" id="2_o7k4q"]
+
+[resource]
+script = ExtResource("2_o7k4q")
+id = "mage_ice_knife"
+target = 1
+cost = 1
+image = ExtResource("1_ltqey")
+card_image = ExtResource("1_o7k4q")
+cardName = "Ice Knife"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

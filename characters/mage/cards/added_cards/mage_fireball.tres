@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://ch13pl0f861kp"]
+
+[ext_resource type="Texture2D" uid="uid://cmcglr6ohhjub" path="res://assets/card/mage_fireball.png" id="1_3pt5f"]
+[ext_resource type="Texture2D" uid="uid://bon8641rs86bo" path="res://assets/cardimage/ChatGPT Image 2026年3月4日 14_00_58.png" id="1_bg3ej"]
+[ext_resource type="Script" uid="uid://brqn8nrsqco85" path="res://characters/mage/cards/added_cards/mage_fireball.gd" id="2_3pt5f"]
+
+[resource]
+script = ExtResource("2_3pt5f")
+id = "mage_fireball"
+target = 1
+cost = 3
+image = ExtResource("1_3pt5f")
+card_image = ExtResource("1_bg3ej")
+cardName = "Fireball"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

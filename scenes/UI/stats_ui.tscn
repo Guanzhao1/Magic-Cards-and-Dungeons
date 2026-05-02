@@ -1,0 +1,60 @@
+[gd_scene load_steps=2 format=3 uid="uid://f8l368l2amy4"]
+
+[ext_resource type="Script" uid="uid://dkqyo8hem8fo1" path="res://scenes/UI/stats_ui.gd" id="1_o7hd0"]
+
+[node name="StatsUI" type="HBoxContainer"]
+anchors_preset = -1
+anchor_left = 0.588
+anchor_top = 0.807
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -669.376
+offset_top = -517.936
+offset_right = -669.376
+offset_bottom = -517.936
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+script = ExtResource("1_o7hd0")
+
+[node name="Block" type="HBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Block" type="Label" parent="Block"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Block"
+
+[node name="BlockLabel" type="Label" parent="Block"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "6"
+
+[node name="Health" type="HBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+
+[node name="Health" type="Label" parent="Health"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "HP"
+
+[node name="HealthLabel" type="Label" parent="Health"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "4"
+
+[node name="Health_" type="Label" parent="Health"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "/"
+
+[node name="HealthMax" type="Label" parent="Health"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "20"

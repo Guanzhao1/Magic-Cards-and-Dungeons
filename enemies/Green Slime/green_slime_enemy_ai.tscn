@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://ckt7p8c2hh28x"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_x4e5d"]
+[ext_resource type="Script" uid="uid://1voyvlch0mo6" path="res://enemies/Green Slime/green_slime_action_1.gd" id="2_38tow"]
+[ext_resource type="Script" uid="uid://bpd5rqjcvuq13" path="res://enemies/Green Slime/green_slime_action_2.gd" id="3_4b4ww"]
+[ext_resource type="Script" uid="uid://g0rcw1ugelgn" path="res://enemies/Green Slime/green_slime_action_3.gd" id="4_sekoi"]
+
+[node name="GreenSlimeAI" type="Node"]
+script = ExtResource("1_x4e5d")
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_38tow")
+type = 1
+chance_weight = 1.0
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_4b4ww")
+type = 1
+chance_weight = 1.0
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_sekoi")
+type = 1
+chance_weight = 1.0

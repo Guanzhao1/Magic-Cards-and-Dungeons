@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://othig645qli6"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_6dv1m"]
+[ext_resource type="Script" uid="uid://uvrxwtnbpy17" path="res://enemies/Plant/plant_action_1.gd" id="2_iaf0k"]
+[ext_resource type="Script" uid="uid://b60nqdxe82k78" path="res://enemies/Plant/plant_action_2.gd" id="3_2oy0w"]
+[ext_resource type="Script" uid="uid://bnj4lf7ssxlr2" path="res://enemies/Plant/plant_action_3.gd" id="4_os6hu"]
+
+[node name="PlantEnemyAi" type="Node"]
+script = ExtResource("1_6dv1m")
+metadata/_custom_type_script = "uid://ci1gcllflqtdr"
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_iaf0k")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_2oy0w")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_os6hu")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"

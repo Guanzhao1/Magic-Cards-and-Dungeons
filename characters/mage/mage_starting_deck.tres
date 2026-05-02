@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CardPile" load_steps=11 format=3 uid="uid://eipewod06ibu"]
+
+[ext_resource type="Script" uid="uid://clepiqvdph1qi" path="res://custom_resources/card.gd" id="1_l62ky"]
+[ext_resource type="Script" uid="uid://dxgodu667a5hx" path="res://custom_resources/card_pile.gd" id="2_htqt2"]
+[ext_resource type="Resource" uid="uid://cwupig1gbp3ty" path="res://characters/mage/cards/mage_attack.tres" id="2_mjbja"]
+[ext_resource type="Resource" uid="uid://3ho05uyduft0" path="res://characters/mage/cards/mage_shield.tres" id="3_2hag6"]
+[ext_resource type="Resource" uid="uid://i1feo2vi4n3b" path="res://characters/mage/cards/mage_arcane_recovery.tres" id="4_yvnjw"]
+[ext_resource type="Resource" uid="uid://b2mp6icmutixh" path="res://characters/mage/cards/added_cards/mage_mana_armor.tres" id="5_2hag6"]
+[ext_resource type="Resource" uid="uid://c1tms8uaa7uqw" path="res://characters/mage/cards/added_cards/mage_fire_splash.tres" id="6_yvnjw"]
+[ext_resource type="Resource" uid="uid://73pvohdsmr4x" path="res://characters/mage/cards/mage_holy_light_max.tres" id="7_i71rm"]
+[ext_resource type="Resource" uid="uid://bidyk1ff0p2sx" path="res://characters/mage/cards/added_cards/mage_ice_knife.tres" id="8_m7vq1"]
+[ext_resource type="Resource" uid="uid://clrldwhfnixax" path="res://characters/mage/cards/added_cards/mage_chaos_bolt.tres" id="9_8ajqc"]
+
+[resource]
+script = ExtResource("2_htqt2")
+cards = Array[ExtResource("1_l62ky")]([ExtResource("4_yvnjw"), ExtResource("4_yvnjw"), ExtResource("2_mjbja"), ExtResource("3_2hag6"), ExtResource("2_mjbja"), ExtResource("3_2hag6"), ExtResource("2_mjbja"), ExtResource("3_2hag6"), ExtResource("2_mjbja"), ExtResource("3_2hag6"), ExtResource("5_2hag6"), ExtResource("6_yvnjw"), ExtResource("7_i71rm"), ExtResource("8_m7vq1"), ExtResource("9_8ajqc")])
+metadata/_custom_type_script = "uid://dxgodu667a5hx"

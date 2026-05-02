@@ -1,0 +1,48 @@
+[gd_scene load_steps=4 format=3 uid="uid://bvbul4ja3oxd5"]
+
+[ext_resource type="Script" uid="uid://ci04uv1b3pqmw" path="res://scenes/victory/victory.gd" id="1_6tedd"]
+[ext_resource type="Texture2D" uid="uid://df6eeyvqm830p" path="res://scenes/victory/win.png" id="2_esff4"]
+[ext_resource type="Texture2D" uid="uid://bog0ffbrpwpa" path="res://scenes/victory/you_win.png" id="3_72nab"]
+
+[node name="victory" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_6tedd")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(581, 344)
+scale = Vector2(0.7558594, 0.7558594)
+texture = ExtResource("2_esff4")
+
+[node name="victory" type="Sprite2D" parent="."]
+position = Vector2(555.0001, 159.00003)
+scale = Vector2(0.4658203, 0.4658203)
+texture = ExtResource("3_72nab")
+
+[node name="main" type="Button" parent="."]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 497.0
+offset_right = 392.0
+offset_bottom = 570.0
+theme_override_font_sizes/font_size = 50
+text = "Menu"
+
+[node name="exit" type="Button" parent="."]
+layout_mode = 0
+offset_left = 722.0
+offset_top = 499.0
+offset_right = 858.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 50
+text = "Exit"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 205.0
+offset_right = 1146.0
+offset_bottom = 247.0
+theme_override_font_sizes/font_size = 30
+text = "Thank you for playing!"
+horizontal_alignment = 1

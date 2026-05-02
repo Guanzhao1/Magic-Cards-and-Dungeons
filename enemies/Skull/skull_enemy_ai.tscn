@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://duxqic6eaqgxs"]
+
+[ext_resource type="Script" uid="uid://ci1gcllflqtdr" path="res://scenes/Enemy/enemy_action_picker.gd" id="1_lhsv6"]
+[ext_resource type="Script" uid="uid://xlname0fb6sv" path="res://enemies/Skull/skull_action_1.gd" id="2_8kbsb"]
+[ext_resource type="Script" uid="uid://cjrnhfc1tg3r5" path="res://enemies/Skull/skull_action_2.gd" id="3_c4h7w"]
+[ext_resource type="Script" uid="uid://c8yv2jiinxjdf" path="res://enemies/Skull/skull_action_3.gd" id="4_dcg3a"]
+
+[node name="SkullEnemyAi" type="Node"]
+script = ExtResource("1_lhsv6")
+metadata/_custom_type_script = "uid://ci1gcllflqtdr"
+
+[node name="Action1" type="Node" parent="."]
+script = ExtResource("2_8kbsb")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action2" type="Node" parent="."]
+script = ExtResource("3_c4h7w")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"
+
+[node name="Action3" type="Node" parent="."]
+script = ExtResource("4_dcg3a")
+type = 1
+chance_weight = 1.0
+metadata/_custom_type_script = "uid://dfosplmq754nb"

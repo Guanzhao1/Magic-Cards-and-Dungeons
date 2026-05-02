@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://c1tms8uaa7uqw"]
+
+[ext_resource type="Texture2D" uid="uid://147275upvdt" path="res://assets/cardimage/ChatGPT Image 2026年3月4日 20_57_46.png" id="1_kvkk2"]
+[ext_resource type="Texture2D" uid="uid://dk3f0u3501kgy" path="res://assets/card/mage_fire_splash.png" id="1_mdet8"]
+[ext_resource type="Script" uid="uid://blssmacdkxsj" path="res://characters/mage/cards/added_cards/mage_fire_splash.gd" id="1_r14nd"]
+
+[resource]
+script = ExtResource("1_r14nd")
+id = "mage_fire_splash"
+target = 1
+cost = 1
+image = ExtResource("1_mdet8")
+card_image = ExtResource("1_kvkk2")
+cardName = "Fire Splash"
+metadata/_custom_type_script = "uid://clepiqvdph1qi"

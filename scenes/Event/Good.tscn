@@ -1,0 +1,76 @@
+[gd_scene load_steps=3 format=3 uid="uid://de32imnon07m"]
+
+[ext_resource type="Script" uid="uid://bttghesgk6j71" path="res://scenes/Event/Good.gd" id="1_4ukp7"]
+[ext_resource type="Texture2D" uid="uid://dsf6cblpk2nyi" path="res://scenes/Event/good.png" id="2_4ukp7"]
+
+[node name="Good" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_4ukp7")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(579, 305)
+scale = Vector2(0.75234574, 0.697133)
+texture = ExtResource("2_4ukp7")
+
+[node name="Accidentally attacked by a trap" type="Label" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 1148.0
+offset_bottom = 93.0
+theme_override_colors/font_color = Color(0, 0.61055017, 1, 1)
+theme_override_font_sizes/font_size = 70
+text = "Magic Circle"
+horizontal_alignment = 1
+
+[node name="Choose one of the three gifts_" type="Label" parent="."]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 82.0
+offset_right = 1151.0
+offset_bottom = 170.0
+theme_override_colors/font_color = Color(0, 0.8439394, 1, 1)
+theme_override_font_sizes/font_size = 40
+text = "select an effect"
+horizontal_alignment = 1
+
+[node name="Addfivedollars" type="Button" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 408.0
+offset_right = 307.0
+offset_bottom = 625.0
+theme_override_font_sizes/font_size = 64
+text = "Add five 
+gold"
+
+[node name="Addfivehealth" type="Button" parent="."]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 410.0
+offset_right = 705.0
+offset_bottom = 627.0
+theme_override_font_sizes/font_size = 64
+text = "Restore 
+all HP"
+
+[node name="Removeonecard" type="Button" parent="."]
+layout_mode = 0
+offset_left = 859.0
+offset_top = 410.0
+offset_right = 1130.0
+offset_bottom = 630.0
+theme_override_font_sizes/font_size = 50
+text = "make
+next battle 
+easier"
+
+[node name="ExitButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 483.0
+offset_top = 454.0
+offset_right = 668.0
+offset_bottom = 577.0
+theme_override_font_sizes/font_size = 60
+text = "Exit"
